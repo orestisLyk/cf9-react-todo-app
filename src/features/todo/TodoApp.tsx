@@ -3,6 +3,7 @@ import {useRef} from "react";
 import {useTodos} from "./hooks/useTodos";
 import TodoList from "./TodoList";
 import TodoStats from "./TodoStats";
+import Button from "../../shared/ui/Button.tsx";
 
 
 const TodoApp = () => {
@@ -30,6 +31,17 @@ const TodoApp = () => {
                 />
 
                 <TodoStats todos={todos} />
+
+                {
+                    todos.length > 0 && (
+                        <Button
+                            addClasses="bg-cf-dark-red"
+                            label="Clear All"
+                            onClick={clearAll}
+                            disabled={todos.length === 0}
+                        />
+                    )
+                }
 
             </div>
         </>
