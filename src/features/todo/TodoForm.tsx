@@ -9,14 +9,13 @@ const TodoForm = ({onAdd, inputRef} : TodoFormProps) => {
 
     const handleSubmit = (e: React.SubmitEvent) => {
         e.preventDefault();
-        if(text.trim() === "") {
+        if(text.trim() !== "") {
             onAdd(text);
             setText("");
         }
     }
 
     const handleChange = ( e: React.ChangeEvent<HTMLInputElement>) => {
-
         setText(e.target.value);
     }
 
@@ -31,7 +30,7 @@ const TodoForm = ({onAdd, inputRef} : TodoFormProps) => {
                     className="flex-1 border p-2 rounded-md"
                     placeholder="new task..."
                 />
-                <Button label="Add" addClasses="" />
+                <Button label="Add" />
             </form>
         </>
     )

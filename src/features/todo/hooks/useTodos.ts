@@ -36,8 +36,4 @@ export const useTodos = () => {
         toggleTodo,
         clearAll
     }
-
-    return {
-
-    }
 }
