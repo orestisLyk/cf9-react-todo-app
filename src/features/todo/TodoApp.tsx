@@ -1,7 +1,8 @@
-import TodoForm from "./TodoForm.tsx";
+import TodoForm from "./TodoForm";
 import {useRef} from "react";
-import {useTodos} from "./hooks/useTodos.ts";
-import TodoList from "./TodoList.tsx";
+import {useTodos} from "./hooks/useTodos";
+import TodoList from "./TodoList";
+import TodoStats from "./TodoStats";
 
 
 const TodoApp = () => {
@@ -27,6 +28,8 @@ const TodoApp = () => {
                     onEdit={editTodo}
                     onDelete={deleteTodo}
                 />
+
+                <TodoStats todos={todos} />
 
             </div>
         </>
